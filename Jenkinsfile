@@ -58,7 +58,7 @@ pipeline {
                     docker run -d \
                       --name ${CONTAINER_NAME} \
                       --restart unless-stopped \
-                      -p 3000:3000 \
+                      -p 3001:3000 \
                       ${DOCKER_IMAGE}:latest
                 '''
             }
